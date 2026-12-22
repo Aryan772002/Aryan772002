@@ -15,7 +15,7 @@ A React and FastAPI app for PDF contract summaries, key-field extraction, and so
 [**Open the app →**](https://ai-contract-analysis-assistant.vercel.app/)
 
 ### [MockMate](https://github.com/Aryan772002/mockmate)
-A deployed full-stack JavaScript project.
+A mock interview practice app with AI feedback, realtime speech transcription, resume scoring, and performance analytics.
 
 [**Open MockMate →**](https://mockmate-ruby.vercel.app/)
 
